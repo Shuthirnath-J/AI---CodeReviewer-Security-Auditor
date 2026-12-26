@@ -1,0 +1,8 @@
+{
+  "name": "codesentinel-frontend",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite --config vite.config.js", "build": "vite --config vite.config.js" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "react": "latest", "react-dom": "latest" }
+}

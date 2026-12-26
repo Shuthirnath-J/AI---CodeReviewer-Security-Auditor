@@ -1,0 +1,13 @@
+{
+  "name": "codesentinel-backend",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "adm-zip": "latest",
+    "@google/genai": "latest",
+    "busboy": "latest",
+    "dotenv": "latest",
+    "pdfkit": "latest"
+  }
+}

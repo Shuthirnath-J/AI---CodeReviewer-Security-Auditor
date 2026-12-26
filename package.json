@@ -1,0 +1,16 @@
+{
+  "name": "codesentinel",
+  "version": "0.2.0",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "backend": "node backend/server.js",
+    "backend:dev": "node --watch backend/server.js",
+    "frontend": "node node_modules/vite/bin/vite.js --config frontend/vite.config.js",
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend\"",
+    "start": "npm run backend"
+  },
+  "devDependencies": {
+    "concurrently": "latest"
+  }
+}
